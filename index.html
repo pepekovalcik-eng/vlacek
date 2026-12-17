@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hurá, umím!</title>
-<meta http-equiv="refresh" content="0; url=../umim/">
-<link rel="canonical" href="https://pepekovalcik-eng.github.io/umim/">
+<meta name="referrer" content="no-referrer">
+<title>Škola jede!</title>
+<link rel="canonical" href="https://skolajede.cz/">
+<script>
+  // Appka sa presťahovala. Uložený postup z tejto adresy odovzdá novej (prijme ho prenos.js).
+  var to = "https://skolajede.cz/";
+  try {
+    var saved = localStorage.getItem("vlacek-v1");
+    if (saved) to += "#prenos=" + encodeURIComponent(saved);
+  } catch (e) { /* bez postupu */ }
+  location.replace(to);
+</script>
 </head>
-<body><p>Appka se přestěhovala: <a href="../umim/">Hurá, umím!</a></p></body>
+<body><p>Appka se přestěhovala: <a href="https://skolajede.cz/">Škola jede!</a></p></body>
 </html>
